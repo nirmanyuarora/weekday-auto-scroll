@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Auto Scroll for Weekday Jobs",
+    "version": "1.0",
+    "description": "Scrolls the job list automatically on jobs.weekday.works",
+    "permissions": ["activeTab", "scripting"],
+    "host_permissions": ["https://jobs.weekday.works/*"],
+    "action": {
+      "default_icon": "icon.png",
+      "default_title": "Auto Scroll Div"
+    },
+    "background": {
+      "service_worker": "background.js"
+    },
+    "icons": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  }
+  
